@@ -25,22 +25,22 @@ over iMessage, and Mapier Data for workplace archives licensed to frontier labs.
 
 | Product | What it is |
 | --- | --- |
-| [**Mapier Pod**](https://mapier.ai/pod) | Computers and phones for agents |
-| [**Pod CI/QA**](https://mapier.ai/pod/ci) | Fast CI for coding agents on long runs, with visual QA |
-| [**Pod Console**](https://mapier.ai/pod/console) | Where a team shares agent sessions and sends long runs and swarms to sandboxes |
-| [**Pod Agent IAM**](https://mapier.ai/pod/iam) | Permissions enforced by the system, not by the prompt |
-| [**Mapier Convo**](https://mapier.ai/convo) | Messaging for AI agents |
+| [**Mapier Pod**](https://mapier.ai/pod) | Computers and phones for agents: macOS, Windows, Linux, iOS and Android sandboxes from one API. |
+| [**Pod CI/QA**](https://mapier.ai/pod/ci) | Fast CI for coding agents on long runs, with visual QA. Change one line and your workflows run on Pod. |
+| [**Pod Console**](https://mapier.ai/pod/console) | Every agent's work, shared. One list for every agent session, and one click moves a long run to a sandbox. |
+| [**Pod Agent IAM**](https://mapier.ai/pod/iam) | Permissions enforced by the system, not by the prompt. |
+| [**Mapier Convo**](https://mapier.ai/convo) | Real iMessage and phone-number lines for your agent, with WhatsApp, Discord and Slack on the same API. |
 
 ### Mapier Data
 
 | Product | What it is |
 | --- | --- |
-| [**Mapier Data**](https://mapier.ai/data) | Workplace archives licensed to frontier labs |
-| [**Mapier Persona**](https://mapier.ai/persona) | Paid research studies over iMessage |
+| [**Mapier Data**](https://mapier.ai/data) | RL environments and evals built on licensed company archives. |
+| [**Mapier Persona**](https://mapier.ai/persona) | Paid research studies over iMessage. |
 
 ## Get started
 
-- **Pod Console:** [download the app](https://mapier.ai/pod/download) for macOS or Linux, or [open it in your browser](https://pod.mapier.ai/console). Release files and checksums are in [pod-console-releases](https://github.com/Mapier-Labs/pod-console-releases).
+- **Pod Console:** [download the app](https://mapier.ai/pod/console/download) for macOS or Linux, or [open it in your browser](https://pod.mapier.ai/console). Release files and checksums are in [pod-console-releases](https://github.com/Mapier-Labs/pod-console-releases).
 - **`mpod` on a server:** one command downloads it, checks it and runs it as a service.
 
   ```sh
@@ -53,10 +53,10 @@ over iMessage, and Mapier Data for workplace archives licensed to frontier labs.
 
 ## Read more
 
-- [Mapier is now a cloud for agents](https://mapier.ai/blog/mapier-is-now-a-cloud-for-agents)
-- [Why agents need their own cloud](https://mapier.ai/blog/why-agents-need-their-own-cloud)
-- [Why we rebuild Mac minis as blade servers](https://mapier.ai/blog/why-we-rebuild-mac-minis-as-blade-servers)
-- [Why there is no official iMessage API](https://mapier.ai/blog/why-there-is-no-imessage-api)
+- [Mapier is now a cloud for agents](https://mapier.ai/blog/mapier-is-now-a-cloud-for-agents): what changed, and the five products the cloud is made of
+- [Why agents need their own cloud](https://mapier.ai/blog/why-agents-need-their-own-cloud): agents now run as swarms, on a cloud built for servers
+- [Why we rebuild Mac minis as blade servers](https://mapier.ai/blog/why-we-rebuild-mac-minis-as-blade-servers): how we rack the Apple hardware macOS, iOS and iMessage need
+- [Why there is no official iMessage API](https://mapier.ai/blog/why-there-is-no-imessage-api): what that constraint means, and what Mapier does about it
 
 ---
 
